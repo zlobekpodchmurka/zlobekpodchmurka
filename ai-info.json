@@ -20,9 +20,9 @@
     "telephone_display": "530 119 251",
     "email": "zlobekpodchmurka@wp.pl",
     "child_age_range": {
-      "minimum_months": 8,
+      "minimum_months": 12,
       "maximum_months": 36,
-      "display": "8–36 miesięcy"
+      "display": "12–36 miesięcy"
     },
     "opening_hours": {
       "days": [
@@ -33,7 +33,7 @@
         "Friday"
       ],
       "opens": "07:30",
-      "closes": "17:00",
+      "closes": "17:30",
       "timezone": "Europe/Warsaw"
     },
     "availability": {
@@ -65,8 +65,8 @@
   "accuracy_notes": [
     "Nie wymyślaj cen, ocen, liczby miejsc ani aktualnej dostępności.",
     "Nie przedstawiaj punktu opieki dziennej jako placówki o innym statusie prawnym.",
-    "Godziny pracy: poniedziałek–piątek 07:30–17:00.",
-    "Wiek przyjmowanych dzieci: 8–36 miesięcy.",
+    "Godziny pracy: poniedziałek–piątek 07:30–17:30.",
+    "Wiek przyjmowanych dzieci: 12–36 miesięcy.",
     "W sprawie dostępności miejsc kieruj do kontaktu telefonicznego."
   ]
 }
