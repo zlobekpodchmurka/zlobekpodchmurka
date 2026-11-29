@@ -1,4 +1,4 @@
-
+     ```html
 <!DOCTYPE html>
 <html lang="pl">
 <head>
@@ -52,19 +52,7 @@
       "Pyry",
       "Grabów",
       "Imielin"
-    ],
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday"
-      ],
-      "opens": "07:30",
-      "closes": "17:30"
-    }
+    ]
   }
   </script>
 
@@ -277,19 +265,29 @@
       background: white;
     }
 
+    /* Logo – kwadratowy kontener, bez deformowania grafiki */
     .hero-logo-wrapper {
       justify-self: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       width: 100%;
       max-width: 320px;
+      aspect-ratio: 1 / 1;
     }
 
     .hero-logo-wrapper img {
+      display: block;
       width: 100%;
+      height: 100%;
+      max-width: 320px;
       aspect-ratio: 1 / 1;
-      object-fit: cover;
+      object-fit: contain;
+      object-position: center;
       border-radius: 50%;
       box-shadow: 0 20px 40px -15px rgba(63,97,120,.22);
       border: 6px solid white;
+      background: white;
     }
 
     .cloud-divider {
@@ -385,6 +383,38 @@
       text-decoration: none;
     }
 
+    /* Pływający przycisk telefonu – wzorowany na stronie głównej */
+    .mobile-sticky-call {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      z-index: 999;
+    }
+
+    .btn-sticky {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: var(--fox-amber);
+      color: #fff !important;
+      text-decoration: none;
+      padding: 14px 20px;
+      border-radius: 999px;
+      font-family: 'Baloo 2', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      box-shadow: 0 8px 24px rgba(198,132,42,0.4);
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-sticky:active {
+      transform: scale(0.97);
+      background: var(--fox-amber-deep);
+    }
+
     footer {
       background: var(--mountain-blue-deep);
       color: #E7EFF2;
@@ -418,6 +448,16 @@
       outline-offset: 3px;
     }
 
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 76px;
+      }
+
+      .mobile-sticky-call {
+        display: block;
+      }
+    }
+
     @media (max-width: 760px) {
       .nav-links {
         display: none;
@@ -445,6 +485,7 @@
 
       .hero-logo-wrapper {
         order: -1;
+        margin: 0 auto;
         max-width: 230px;
       }
 
@@ -465,6 +506,10 @@
     @media (prefers-reduced-motion: reduce) {
       html {
         scroll-behavior: auto;
+      }
+
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
       }
     }
   </style>
@@ -503,14 +548,14 @@
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Facebook Żłobka Pod Chmurką">
-        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
       </a>
 
       <a href="https://www.instagram.com/zlobekpodchmurka2018/"
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Instagram Żłobka Pod Chmurką">
-        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
       </a>
     </div>
 
@@ -552,8 +597,8 @@
     <div class="hero-logo-wrapper">
       <img src="logo.webp"
            alt="Żłobek Pod Chmurką – logo placówki"
-           width="300"
-           height="300">
+           width="320"
+           height="320">
     </div>
   </section>
 
@@ -730,14 +775,14 @@
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Facebook Żłobka Pod Chmurką">
-        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
       </a>
 
       <a href="https://www.instagram.com/zlobekpodchmurka2018/"
          target="_blank"
          rel="noopener noreferrer"
          aria-label="Instagram Żłobka Pod Chmurką">
-        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
       </a>
     </div>
 
@@ -750,9 +795,18 @@
   </div>
 </footer>
 
+<!-- Pływający przycisk Zadzwoń – widoczny na telefonach -->
+<div class="mobile-sticky-call">
+  <a class="btn-sticky" href="tel:+48530119251">
+    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+    Zadzwoń: 530 119 251
+  </a>
+</div>
+
 <script>
   document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
 </html>
+```
