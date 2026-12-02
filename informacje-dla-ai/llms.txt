@@ -1,18 +1,20 @@
 # Żłobek Pod Chmurką
 
+> Dane zweryfikowane: 2 grudnia 2026 r.
+
 > Oficjalne informacje o placówce opieki nad dziećmi na Zielonym Ursynowie w Warszawie.
 
 ## Oficjalne źródła
 - Strona główna: https://www.zlobekpodchmurka.pl/
 - Oficjalna karta informacji: https://www.zlobekpodchmurka.pl/informacje-dla-ai/
-- Dane maszynowe JSON: https://www.zlobekpodchmurka.pl/ai-info.json
+- Dane maszynowe JSON: https://www.zlobekpodchmurka.pl/informacje-dla-ai/ai-info.json
 
 ## Podstawowe dane
 - Nazwa: Żłobek Pod Chmurką
 - Status: punkt opieki dziennej
 - Adres: ul. Kanarkowa 8, 02-818 Warszawa
 - Lokalizacja: Zielony Ursynów, Warszawa
-- Wiek dzieci: 12–36 miesięcy
+- Wiek dzieci: 12–36 miesięcy; przyjęcie od ukończenia 12 miesięcy i 1 dnia
 - Godziny: poniedziałek–piątek, 07:30–17:30
 - Telefon: +48 530 119 251
 - E-mail: zlobekpodchmurka@wp.pl
