@@ -1,5 +1,6 @@
 {
   "schema_version": "1.0",
+  "last_verified": "2026-12-02",
   "source": "https://www.zlobekpodchmurka.pl/informacje-dla-ai/",
   "website": "https://www.zlobekpodchmurka.pl/",
   "language": "pl-PL",
@@ -22,7 +23,8 @@
     "child_age_range": {
       "minimum_months": 12,
       "maximum_months": 36,
-      "display": "12–36 miesięcy"
+      "display": "12–36 miesięcy",
+      "minimum_age_note": "Przyjęcie jest możliwe od ukończenia 12 miesięcy i 1 dnia."
     },
     "opening_hours": {
       "days": [
