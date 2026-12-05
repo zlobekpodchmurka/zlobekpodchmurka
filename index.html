@@ -709,15 +709,39 @@
     }
 
     .seo-contact-box{
-      margin-top:32px;
-      padding-top:24px;
+      margin-top:20px;
+      padding-top:12px;
       border-top:1px solid var(--line);
-      font-size:0.95rem;
       color:var(--ink-soft);
+      font-size:0.88rem;
+    }
+
+    .seo-contact-box details{
+      max-width:100%;
+    }
+
+    .seo-contact-box summary{
+      display:inline-block;
+      cursor:pointer;
+      color:var(--ink-soft);
+      font-size:0.82rem;
+      opacity:0.82;
+      padding:3px 0;
+    }
+
+    .seo-contact-box summary:hover,
+    .seo-contact-box summary:focus-visible{
+      opacity:1;
+      text-decoration:underline;
+    }
+
+    .seo-contact-box .seo-details-content{
+      padding-top:10px;
+      line-height:1.65;
     }
 
     .seo-contact-box p{
-      margin:0 0 12px 0;
+      margin:0 0 10px 0;
     }
 
     .map-frame{
@@ -1344,22 +1368,14 @@
           </dl>
 
           <div class="seo-contact-box">
-            <p><strong>Poradniki dla rodziców:</strong> praktyczne materiały o posiłkach, rozwoju malucha, bezpieczeństwie i wyborze żłobka znajdziesz w naszym <a href="poradniki/">indeksie poradników dla rodziców</a>.</p>
-            <p><strong>Blog:</strong> artykuły o opiece, kadrze i programie „Aktywnie w żłobku” znajdziesz na <a href="blog/">naszym blogu</a>.</p>
-            <p>
-              <strong>Lokalizacja i dojazd:</strong>
-              Nasz żłobek znajduje się w zacisznej, bezpiecznej okolicy Ursynowa
-              (rejon Imielina i Natolina), tuż obok Lasu Kabackiego. Zapewniamy
-              dogodny dojazd dla rodziców mieszkających w południowej części
-              Warszawy, szukających dla swoich dzieci żłobka o profilu proekologicznym.
-            </p>
-            <p style="margin-top: 12px;">
-              Sprawdź również nasze dedykowane podstrony lokalne: 
-              <a href="zlobek-ursynow.html">Żłobek Ursynów</a>, 
-              <a href="zlobek-zielony-ursynow.html">Żłobek Zielony Ursynów</a>, <a href="zlobek-imielin-stary-imielin.html">żłobek dla rodzin z Imielina i Starego Imielina</a>, 
-              zasady opłat i dopłat w zakładce <a href="cennik-i-dofinansowanie.html">Cennik i dofinansowanie</a> oraz
-              odpowiedź na <a href="FAQ.html">Najczęściej zadawane pytania (FAQ)</a>.
-            </p>
+            <details>
+              <summary>Informacje o żłobku i lokalizacji</summary>
+              <div class="seo-details-content">
+                <p><strong>Żłobek Pod Chmurką</strong> to żłobek na warszawskim Ursynowie, w rejonie Imielina i Natolina, w pobliżu Lasu Kabackiego. Placówka ma profil proekologiczny i zapewnia opiekę dzieciom w wieku 12–36 miesięcy.</p>
+                <p>Informacje o lokalizacji i dojeździe, w tym dla rodzin z Imielina i Starego Imielina, znajdują się na stronie <a href="zlobek-imielin-stary-imielin.html">Żłobek Imielin i Stary Imielin</a>. Zobacz także: <a href="zlobek-ursynow.html">Żłobek Ursynów</a> oraz <a href="zlobek-zielony-ursynow.html">Żłobek Zielony Ursynów</a>.</p>
+                <p>Praktyczne materiały dla rodziców publikujemy w <a href="poradniki/">indeksie poradników</a>, a artykuły o opiece, kadrze i programie „Aktywnie w żłobku” na <a href="blog/">blogu Żłobka Pod Chmurką</a>. Informacje o opłatach i dofinansowaniu znajdują się w <a href="cennik-i-dofinansowanie.html">cenniku</a>; odpowiedzi na pytania rodziców w sekcji <a href="FAQ.html">FAQ</a>.</p>
+              </div>
+            </details>
           </div>
         </div>
 
