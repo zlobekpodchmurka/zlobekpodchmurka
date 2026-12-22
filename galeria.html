@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeria zdjęć – Żłobek Pod Chmurką Ursynów</title>
+  <meta name="description" content="Zobacz, jak wygląda codzienność w Żłobku Pod Chmurką na Ursynowie. Zdjęcia z zabaw, spacerów, aktywności na świeżym powietrzu i spotkań ze zwierzętami.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Żłobek Pod Chmurką">
+  <link rel="canonical" href="https://www.zlobekpodchmurka.pl/galeria.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Galeria – Żłobek Pod Chmurką Ursynów">
+  <meta property="og:description" content="Codzienne zabawy, spacery i aktywności dzieci w Żłobku Pod Chmurką na Ursynowie.">
+  <meta property="og:url" content="https://www.zlobekpodchmurka.pl/galeria.html">
+  <meta property="og:image" content="https://www.zlobekpodchmurka.pl/Zdjecia/zlobek-pod-chmurka-ursynow-spacer-lesny-dzieci.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--sky:#EEF5F8;--cloud:#fff;--blue:#3F6178;--blue-light:#5E86A0;--amber:#E2A23D;--ink:#26333B;--muted:#5B6B74;--line:#D8E3E8}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.6 'Karla',sans-serif}
+    a{color:var(--blue)}
+    .wrap{max-width:1140px;margin:auto;padding:0 28px}
+    header{background:rgba(255,255,255,.72);border-bottom:1px solid var(--line)}
+    .top{max-width:1140px;margin:auto;padding:18px 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:600 1.2rem 'Baloo 2',sans-serif;color:var(--blue)}
+    .brand img{width:44px;height:44px;object-fit:cover;border-radius:50%}
+    .topnav{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    .topnav a{text-decoration:none}.topnav a:hover{text-decoration:underline}
+    main{padding:48px 0 70px}
+    .eyebrow{color:var(--amber);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.82rem}
+    h1,h2{font-family:'Baloo 2',sans-serif;color:var(--blue);line-height:1.15}
+    h1{font-size:clamp(2rem,5vw,3rem);margin:.2em 0}
+    .intro{max-width:760px;color:var(--muted);font-size:1.08rem}
+    .gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:34px}
+    figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 5px 18px rgba(63,97,120,.07)}
+    figure button{display:block;width:100%;padding:0;border:0;background:#e8eff2;cursor:zoom-in;overflow:hidden}
+    figure img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+    figure button:hover img{transform:scale(1.035)}
+    figcaption{padding:13px 15px 15px;color:var(--muted);font-size:.96rem}
+    .tag{display:block;color:var(--blue-light);font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:3px}
+    .note{margin-top:42px;padding:22px 24px;background:#fff;border:1px solid var(--line);border-radius:12px;color:var(--muted)}
+    .back{display:inline-block;margin-top:24px;text-decoration:none;font-weight:700}
+    footer{background:#fff;border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.9rem}
+    .lightbox{position:fixed;inset:0;z-index:10;background:rgba(18,30,38,.92);display:none;align-items:center;justify-content:center;padding:24px}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(1100px,94vw);max-height:82vh;object-fit:contain;border-radius:8px}
+    .lightbox button{position:absolute;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:30px;width:46px;height:46px;border-radius:50%;cursor:pointer}
+    .close{top:18px;right:20px}.prev{left:18px;top:50%;transform:translateY(-50%)}.next{right:18px;top:50%;transform:translateY(-50%)}
+    @media(max-width:800px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:540px){.top{align-items:flex-start;flex-direction:column}.gallery{grid-template-columns:1fr;gap:16px}.wrap{padding:0 18px}main{padding-top:32px}.lightbox{padding:12px}.prev{left:8px}.next{right:8px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <a class="brand" href="index.html"><img src="logo.webp" width="44" height="44" alt="">Żłobek Pod Chmurką</a>
+      <nav class="topnav" aria-label="Nawigacja">
+        <a href="index.html">Strona główna</a>
+        <a href="blog/">Blog</a>
+        <a href="poradniki/">Poradniki</a>
+        <a href="cennik-i-dofinansowanie.html">Cennik</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <span class="eyebrow">Żłobek Pod Chmurką · Warszawa-Ursynów</span>
+      <h1>Galeria – tak spędzamy czas</h1>
+      <p class="intro">Kilka kadrów z naszej codzienności: wspólnej zabawy, spacerów, odkrywania przyrody i aktywności na świeżym powietrzu. W Żłobku Pod Chmurką stawiamy na kameralną atmosferę i różnorodne doświadczenia każdego dnia.</p>
+
+      <section class="gallery" aria-label="Zdjęcia z życia Żłobka Pod Chmurką">
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-pod-chmurka-ursynow-spacer-lesny-dzieci.webp" aria-label="Powiększ zdjęcie: leśny spacer"><img src="Zdjecia/zlobek-pod-chmurka-ursynow-spacer-lesny-dzieci.webp" alt="Dzieci z Żłobka Pod Chmurką podczas spaceru leśnego na Ursynowie" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Blisko natury</span>Spacer i odkrywanie przyrody w okolicy Lasu Kabackiego</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-zabawy-jesienne-dzieci-w-lesie.webp" aria-label="Powiększ zdjęcie: jesienne zabawy"><img src="Zdjecia/zlobek-zabawy-jesienne-dzieci-w-lesie.webp" alt="Jesienne zabawy dzieci w lesie – Żłobek Pod Chmurką Ursynów" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Blisko natury</span>Jesienne aktywności i poznawanie leśnych skarbów</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-pod-chmurka-ursynow-zabawy-na-sniegu.webp" aria-label="Powiększ zdjęcie: zabawy na śniegu"><img src="Zdjecia/zlobek-pod-chmurka-ursynow-zabawy-na-sniegu.webp" alt="Zimowe zabawy dzieci na śniegu w Żłobku Pod Chmurką na Ursynowie" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Blisko natury</span>Zima też jest okazją do ruchu i poznawania otoczenia</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-pod-chmurka-ursynow-zabawa-pluszakami.webp" aria-label="Powiększ zdjęcie: zabawa pluszakami"><img src="Zdjecia/zlobek-pod-chmurka-ursynow-zabawa-pluszakami.webp" alt="Dzieci bawiące się pluszakami w Żłobku Pod Chmurką na Ursynowie" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Codzienna zabawa</span>Swobodna zabawa i wspólne spędzanie czasu</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-dziecko-z-balonem-mis.webp" aria-label="Powiększ zdjęcie: dziecko z balonem"><img src="Zdjecia/zlobek-dziecko-z-balonem-mis.webp" alt="Dziecko z balonem podczas zabawy w Żłobku Pod Chmurką" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Codzienna zabawa</span>Małe radości i chwile beztroskiej zabawy</figcaption>
+        </figure>
+        <figure>
+          <button type="button" data-full="Zdjecia/zlobek-dzieci-karmienie-alpaki.webp" aria-label="Powiększ zdjęcie: spotkanie z alpakami"><img src="Zdjecia/zlobek-dzieci-karmienie-alpaki.webp" alt="Dzieci podczas spotkania i karmienia alpaki – aktywność Żłobka Pod Chmurką" width="1200" height="800" loading="lazy" decoding="async"></button>
+          <figcaption><span class="tag">Wyjątkowe spotkania</span>Bezpośredni kontakt ze zwierzętami i nowe doświadczenia</figcaption>
+        </figure>
+      </section>
+
+      <div class="note"><strong>Codzienność, nie tylko od święta.</strong> Zdjęcia pokazują wybrane aktywności dzieci – od spokojnej zabawy po wspólne wyjścia i poznawanie świata poza salą.</div>
+      <a class="back" href="index.html">← Wróć na stronę główną</a>
+    </div>
+  </main>
+  <footer><div class="wrap">© 2026 Żłobek Pod Chmurką · ul. Kanarkowa 8, Warszawa-Ursynów · <a href="tel:+48530119251">530 119 251</a></div></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Powiększone zdjęcie">
+    <button class="close" type="button" aria-label="Zamknij">×</button>
+    <button class="prev" type="button" aria-label="Poprzednie zdjęcie">‹</button>
+    <img id="lightboxImage" src="" alt="">
+    <button class="next" type="button" aria-label="Następne zdjęcie">›</button>
+  </div>
+  <script>
+    (function(){
+      const items=Array.from(document.querySelectorAll('.gallery button[data-full]'));
+      const box=document.getElementById('lightbox');
+      const image=document.getElementById('lightboxImage');
+      let current=0;
+      function show(index){current=(index+items.length)%items.length;const source=items[current].dataset.full;image.src=source;image.alt=items[current].querySelector('img').alt;box.classList.add('open');document.body.style.overflow='hidden';}
+      function close(){box.classList.remove('open');image.src='';document.body.style.overflow='';}
+      items.forEach((item,index)=>item.addEventListener('click',()=>show(index)));
+      box.querySelector('.close').addEventListener('click',close);
+      box.querySelector('.prev').addEventListener('click',()=>show(current-1));
+      box.querySelector('.next').addEventListener('click',()=>show(current+1));
+      box.addEventListener('click',event=>{if(event.target===box)close();});
+      document.addEventListener('keydown',event=>{if(!box.classList.contains('open'))return;if(event.key==='Escape')close();if(event.key==='ArrowLeft')show(current-1);if(event.key==='ArrowRight')show(current+1);});
+    })();
+  </script>
+</body>
+</html>
